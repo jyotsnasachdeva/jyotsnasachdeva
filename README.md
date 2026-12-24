@@ -1,8 +1,8 @@
 # Hi, I’m Jyotsna 👋
 
-- 🎓 Computer Science undergraduate at Thapar Institute of Engineering & Technology, Patiala (CGPA 9.46/10)
-- 🤖 Working on machine learning, computer vision and the apps around them
-- 🔬 Research Intern at Samsung PRISM, working on quality checks for computer vision annotations
+-  Computer Science undergraduate at Thapar Institute of Engineering & Technology, Patiala (CGPA 9.46/10)
+-  Working on machine learning, computer vision and the apps around them
+-  Research Intern at Samsung PRISM, working on quality checks for computer vision annotations
 
 ## Skills
 
