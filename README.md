@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I’m Jyotsna 👋
 
-<!--
-**jyotsnasachdeva/jyotsnasachdeva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🎓 Computer Science undergraduate at Thapar Institute of Engineering & Technology, Patiala (CGPA 9.46/10)
+- 🤖 Working on machine learning, computer vision and the apps around them
+- 🔬 Research Intern at Samsung PRISM, working on quality checks for computer vision annotations
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+C++, Python, JavaScript, SQL · PyTorch, TensorFlow, Scikit-Learn · FastAPI, React, Node.js, MySQL, MongoDB
+
+## Let’s connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/jyotsna-sachdeva/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jyotsnasachdeva3@gmail.com)
